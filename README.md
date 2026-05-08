@@ -1,16 +1,41 @@
-## Hi there 👋
+# 👋 Olá, eu sou o Leonardo
 
-<!--
-**leonardodiirr/leonardodiirr** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 Estudante de Análise e Desenvolvimento de Sistemas  
+🚀 Focado em Cloud Computing e DevOps  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧠 Sobre mim
+Sou estudante de tecnologia com foco em me tornar um profissional de Cloud/DevOps.  
+Atualmente estou desenvolvendo projetos práticos para consolidar meus conhecimentos em programação, versionamento e infraestrutura.
+
+---
+
+## 🚀 Tecnologias e ferramentas
+- Python 🐍
+- Git & GitHub
+- Linux 🐧
+- SQL (Banco de Dados)
+
+---
+
+## 📈 Atualmente estudando
+- Automação com Python
+- Versionamento com Git
+- Fundamentos de Cloud Computing
+- Linux para servidores
+
+---
+
+## 🎯 Objetivo
+Busco minha primeira oportunidade na área de tecnologia, com foco em Cloud/DevOps, onde eu possa aprender, crescer e contribuir com projetos reais.
+
+---
+
+## 📂 Meus projetos
+Confira meus repositórios para ver meus projetos e evolução na área 🚀
+
+---
+
+## 📫 Contato
+- Email: leonardodiirr.dev@gmail.com
