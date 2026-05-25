@@ -8,19 +8,19 @@ Tenho desenvolvido projetos práticos para aplicar conceitos de programação, v
 Hoje meus estudos estão mais voltados para o ecossistema .NET, Linux, Git e fundamentos de Cloud/DevOps.
 
 ## Tecnologias e Ferramentas
-C# / .NET
-Git & GitHub
-Linux
-SQL
+- C# / .NET
+- Git & GitHub
+- Linux
+- SQL
 
 ## Atualmente estudando
-ASP.NET Core
-APIs REST
-Docker
-Cloud Computing
-Linux para servidores
-Versionamento com Git
-Estruturação de projetos backend
+- ASP.NET Core
+- APIs REST
+- Docker
+- Cloud Computing
+- Linux para servidores
+- Versionamento com Git
+- Estruturação de projetos backend
 
 ## Objetivo
 Busco minha primeira oportunidade na área de tecnologia para ganhar experiência prática, evoluir profissionalmente e participar de projetos reais, principalmente nas áreas de backend, cloud e DevOps.
