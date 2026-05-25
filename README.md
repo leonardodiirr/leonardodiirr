@@ -1,41 +1,32 @@
-# 👋 Olá, eu sou o Leonardo
+## Olá, eu sou o Leonardo
+Estudante de Análise e Desenvolvimento de Sistemas
+Focado em Backend, Cloud Computing e DevOps
 
-💻 Estudante de Análise e Desenvolvimento de Sistemas  
-🚀 Focado em Cloud Computing e DevOps  
+## Sobre mim
+Sou estudante de tecnologia e atualmente estou focado em evoluir meus conhecimentos em desenvolvimento backend, infraestrutura e computação em nuvem.
+Tenho desenvolvido projetos práticos para aplicar conceitos de programação, versionamento, arquitetura de software e boas práticas utilizadas no mercado.
+Hoje meus estudos estão mais voltados para o ecossistema .NET, Linux, Git e fundamentos de Cloud/DevOps.
 
----
+## Tecnologias e Ferramentas
+C# / .NET
+Git & GitHub
+Linux
+SQL
 
-## 🧠 Sobre mim
-Sou estudante de tecnologia com foco em me tornar um profissional de Cloud/DevOps.  
-Atualmente estou desenvolvendo projetos práticos para consolidar meus conhecimentos em programação, versionamento e infraestrutura.
+## Atualmente estudando
+ASP.NET Core
+APIs REST
+Docker
+Cloud Computing
+Linux para servidores
+Versionamento com Git
+Estruturação de projetos backend
 
----
+## Objetivo
+Busco minha primeira oportunidade na área de tecnologia para ganhar experiência prática, evoluir profissionalmente e participar de projetos reais, principalmente nas áreas de backend, cloud e DevOps.
 
-## 🚀 Tecnologias e ferramentas
-- Python 🐍
-- Git & GitHub
-- Linux 🐧
-- SQL (Banco de Dados)
+## Projetos
+Aqui no GitHub compartilho meus projetos, estudos e minha evolução na área de desenvolvimento e infraestrutura.
 
----
-
-## 📈 Atualmente estudando
-- Automação com Python
-- Versionamento com Git
-- Fundamentos de Cloud Computing
-- Linux para servidores
-
----
-
-## 🎯 Objetivo
-Busco minha primeira oportunidade na área de tecnologia, com foco em Cloud/DevOps, onde eu possa aprender, crescer e contribuir com projetos reais.
-
----
-
-## 📂 Meus projetos
-Confira meus repositórios para ver meus projetos e evolução na área 🚀
-
----
-
-## 📫 Contato
-- Email: leonardodiirr.dev@gmail.com
+## Contato
+leonardodiirr.dev@gmail.
